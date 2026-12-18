@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://halidoutraore900-boop.github.io/service-commercial-site/sitemap.xml
+Sitemap: https://servicetravail200-arch.github.io/service-commercial/sitemap.xml
