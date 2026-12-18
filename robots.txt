@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://halidoutraore900-boop.github.io/service-commercial-site/sitemap.xml
